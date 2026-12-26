@@ -12,6 +12,7 @@ export default defineConfig({
     setupNodeEvents(on, config) {
       visualEvalPlugin(on, config, {
         provider: 'openai',
+        model: 'gpt-6-luna',
         debug: true,
       });
 
