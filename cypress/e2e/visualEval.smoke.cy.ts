@@ -53,7 +53,7 @@ describe('visual eval smoke', () => {
       });
     }
 
-    cy.visualTest('baseline-page-obvious-bug', { capture: 'viewport' });
+    cy.visualTest('baseline-page-obvious-bug');
 
     if (!generating) {
       cy.then(() => {
